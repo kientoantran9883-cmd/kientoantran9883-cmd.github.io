@@ -1,0 +1,1 @@
+var e=new Map;function t(t){e.set(t.id,{id:t.id,name:t.name,definition:t})}function n(t){return e.get(t)}export{t as n,n as t};
