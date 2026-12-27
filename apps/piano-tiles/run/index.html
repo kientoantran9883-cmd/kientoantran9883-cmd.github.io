@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="zh-CN" data-theme="dark">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=no"
+    />
+    <title>MyLab · 个人软件实验室</title>
+    <meta
+      name="description"
+      content="MyLab 个人软件中心：3D 小游戏、随机选择器、图片与 PDF 工具箱、日期时间工具和 AI 助手，一个入口全部拥有。"
+    />
+    <meta name="theme-color" content="#0b1020" />
+    <meta name="color-scheme" content="dark light" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-title" content="MyLab" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="format-detection" content="telephone=no" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="icon" href="/favicon-32.png" sizes="32x32" type="image/png" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <style>html[data-theme=dark] body{background:#070b16}html[data-theme=light] body{background:#f5f7fc}</style>
+    <script>
+      // 在应用脚本加载前同步应用已保存的主题，避免主题闪烁
+      ;(function () {
+        try {
+          var raw = localStorage.getItem('mylab:theme')
+          var saved = raw ? JSON.parse(raw) : 'system'
+          var dark =
+            saved === 'dark' ||
+            (saved !== 'light' && window.matchMedia('(prefers-color-scheme: dark)').matches)
+          document.documentElement.dataset.theme = dark ? 'dark' : 'light'
+        } catch (e) {
+          document.documentElement.dataset.theme = 'dark'
+        }
+      })()
+    </script>
+    <script type="module" crossorigin src="/assets/index-BRMKy8k9.js"></script>
+    <link rel="modulepreload" crossorigin href="/assets/vendor-vue-Do-y2nyZ.js">
+    <link rel="modulepreload" crossorigin href="/assets/_plugin-vue_export-helper-BDNMzG2s.js">
+    <link rel="modulepreload" crossorigin href="/assets/storage-xHuN0yzY.js">
+    <link rel="modulepreload" crossorigin href="/assets/preload-helper-D3w1SgxO.js">
+    <link rel="modulepreload" crossorigin href="/assets/apps-BC1PpyWx.js">
+    <link rel="stylesheet" crossorigin href="/assets/index-Qb1hOf3W.css">
+  <link rel="manifest" href="/manifest.webmanifest"></head>
+  <body>
+    <div id="app"></div>
+    <noscript>MyLab 需要启用 JavaScript 才能运行。</noscript>
+  </body>
+</html>
